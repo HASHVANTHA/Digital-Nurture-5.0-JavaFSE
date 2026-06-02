@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center text-primary mb-4">
+            Community Event Registration
+        </h1>
+        <div class="card shadow">
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Full Name
+                        </label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter your name">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Email Address
+                        </label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                @
+                            </span>
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Enter your email">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Select Event
+                        </label>
+                        <select class="form-select">
+                            <option>
+                                Cultural Festival
+                            </option>
+                            <option>
+                                Sports Meet
+                            </option>
+                            <option>
+                                Skill Workshop
+                            </option>
+                        </select>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input type="checkbox"
+                               class="form-check-input"
+                               id="agree">
+                        <label class="form-check-label"
+                               for="agree">
+                            I agree to the terms and conditions
+                        </label>
+                    </div>
+                    <button type="submit"
+                            class="btn btn-success">
+                        Register
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Groups and Toggle Buttons</title>
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center text-primary mb-4">
+            Community Event Actions
+        </h1>
+        <h3>Button Group</h3>
+        <div class="btn-group mb-4">
+            <button class="btn btn-primary">
+                Home
+            </button>
+            <button class="btn btn-success">
+                Events
+            </button>
+            <button class="btn btn-warning">
+                Contact
+            </button>
+        </div>
+        <hr>
+        <h3>Select Event Categories</h3>
+        <div class="mb-3">
+            <input type="checkbox"
+                   class="btn-check"
+                   id="cultural">
+            <label class="btn btn-outline-primary"
+                   for="cultural">
+                Cultural
+            </label>
+            <input type="checkbox"
+                   class="btn-check"
+                   id="sports">
+            <label class="btn btn-outline-success"
+                   for="sports">
+                Sports
+            </label>
+            <input type="checkbox"
+                   class="btn-check"
+                   id="workshop">
+            <label class="btn btn-outline-danger"
+                   for="workshop">
+                Workshop
+            </label>
+        </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

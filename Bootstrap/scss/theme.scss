@@ -1,0 +1,19 @@
+$primary: #6f42c1;   
+$success: #198754;
+$danger: #dc3545;
+$warning: #ffc107;
+$border-radius: 20px;
+$btn-padding-y: 0.7rem;
+$btn-padding-x: 1.4rem;
+$btn-font-weight: 600;
+@import "../node_modules/bootstrap/scss/bootstrap";
+body {
+    background-color: #f4f4f9;
+}
+h1 {
+    text-align: center;
+    color: $primary;
+}
+.card {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

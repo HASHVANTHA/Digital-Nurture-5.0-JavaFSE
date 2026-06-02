@@ -1,0 +1,11 @@
+$primary: #ff5733;
+$success: #28a745;
+$border-radius: 15px;
+@import "../node_modules/bootstrap/scss/bootstrap";
+body {
+    background-color: #f8f9fa;
+}
+h1 {
+    text-align: center;
+    color: $primary;
+}

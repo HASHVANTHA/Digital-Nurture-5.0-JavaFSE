@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap JavaScript Plugins</title>
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-primary">
+            Community Event Details
+        </h1>
+        <p>
+            Click the button below to view more information about the event.
+        </p>
+        <button class="btn btn-success"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#eventInfo">
+            View Event Details
+        </button>
+        <div class="collapse mt-3" id="eventInfo">
+            <div class="card card-body">
+                <h4>Community Cultural Festival</h4>
+                <p>
+                    Date: 15 August 2026
+                </p>
+                <p>
+                    Venue: City Community Hall
+                </p>
+                <p>
+                    Activities include music, dance,
+                    food stalls and competitions.
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

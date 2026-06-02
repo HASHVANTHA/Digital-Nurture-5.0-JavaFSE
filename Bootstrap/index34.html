@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Modal Popup</title>
+    <link rel="stylesheet"
+          href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5 text-center">
+        <h1 class="text-primary mb-4">
+            Community Event Details
+        </h1>
+        <button class="btn btn-success"
+                data-bs-toggle="modal"
+                data-bs-target="#eventModal">
+            View Event Details
+        </button>
+    </div>
+    <div class="modal fade"
+         id="eventModal"
+         tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Cultural Festival 2026
+                    </h5>
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Join us for the biggest cultural festival
+                        featuring music, dance, food stalls,
+                        and competitions.
+                    </p>
+
+                    <ul>
+                        <li>Date: 10 July 2026</li>
+                        <li>Venue: City Ground</li>
+                        <li>Entry: Free</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+                    <button class="btn btn-primary">
+                        Register Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
